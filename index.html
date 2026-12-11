@@ -1,1 +1,608 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>For Saniya ji🤍✨</title><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"><style>*{margin:0;padding:0;box-sizing:border-box}body{height:100vh;overflow:hidden;background:#74070E;display:flex;justify-content:center;align-items:center;font-family:"Poppins",sans-serif}.hearts{position:fixed;inset:0;pointer-events:none;z-index:1}.heart{position:absolute;text-shadow:0 0 8px rgba(255,255,255,.8);animation:pop 1.5s ease-in-out infinite}@keyframes pop{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}.glass{z-index:5;background:rgba(255,255,255,.15);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-radius:25px;padding:30px;box-shadow:0 20px 45px rgba(0,0,0,.5);width:90%;max-width:400px;text-align:center;border:1px solid rgba(255,255,255,.2);position:relative}.glitter{font-family:"Playfair Display",serif;font-weight:900;background:linear-gradient(120deg,#ffd700,#fff,#ffb6c1,#fff,#ffd700);background-size:300% 300%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:glitter 2s infinite}@keyframes glitter{0%{background-position:0% 50%}100%{background-position:100% 50%}}h1{color:#fff;font-size:1.8rem;margin-bottom:25px;line-height:1.5}.peek-img,.hand-heart{width:30px;vertical-align:middle;display:inline-block}.buttons{height:160px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;margin-top:20px;width:100%}.btn-base{padding:16px 38px;font-size:1.2rem;border-radius:50px;border:none;font-weight:700;cursor:pointer;transition:all 0.1s ease}#yes{background:#ff4d6d;color:#fff;box-shadow:0 8px 20px rgba(255,77,109,.5);z-index:10}#no{background:rgba(0,0,0,.7);color:#fff;z-index:100;white-space:nowrap;position:relative}.success{display:none;flex-direction:column;align-items:center;gap:20px;min-height:350px;justify-content:center}.success h2{color:#fff;font-size:1.6rem;font-family:"Playfair Display",serif;line-height:1.4}.cat{width:100%;max-width:220px;border-radius:20px;opacity:0;transform:scale(.5);transition:all .8s cubic-bezier(0.175,0.885,0.32,1.275);display:none}#sn{color:#ffd700;font-size:1.1rem;margin-top:15px;font-weight:600;opacity:0;transition:opacity 1.5s ease;text-shadow:0 0 10px rgba(0,0,0,0.5)}</style></head><body><audio id="m" loop><source src="heeriye.mp3" type="audio/mpeg"></audio><div class="hearts"></div><div class="glass" id="main"><h1><span class="gold glitter">SANIYA JI ✨🤍</span><br>Am I qualified to meet you?<br>Can we meet this weekend?🤍🐱<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1fae3/512.webp" class="peek-img"></h1><div class="buttons" id="btnArea"><button id="yes" class="btn-base">YES 🥰</button><button id="no" class="btn-base">NO 😏</button></div></div><div class="glass success" id="suc"><h2>Looking forward to it "Jahan Ara"😉🤍✨</h2><img src="cat.gif" class="cat" id="cat"><div id="sn">we’d have a great conversation in person...😬🫶🏼</div></div><script>const hBox=document.querySelector(".hearts"),yB=document.getElementById("yes"),nB=document.getElementById("no"),aud=document.getElementById("m"),cat=document.getElementById("cat"),main=document.getElementById("main"),suc=document.getElementById("suc"),sn=document.getElementById("sn"),ems=["❤️","💐","🌸","🌻","🌼","🫠","💫","💞","🤍","💖","💕","😍","💝","😘","🐱","✨","🌹"];let act=false;function spawn(){if(!act)return;const h=document.createElement("div");h.className="heart";h.innerText=ems[Math.floor(Math.random()*ems.length)];h.style.fontSize=Math.random()*18+12+"px";h.style.left=Math.random()*100+"vw";h.style.top="110vh";hBox.appendChild(h);let y=110,s=Math.random()*0.6+0.6,x=0,sp=(Math.random()-0.5)*1;const i=setInterval(()=>{y-=s;x+=sp;h.style.top=y+"vh";h.style.transform=`translateX(${x}px)`;h.style.opacity=(y+10)/100;if(y<-20){clearInterval(i);h.remove()}},30)}yB.onclick=()=>{act=true;aud.play();setInterval(spawn,400);main.style.display="none";suc.style.display="flex";setTimeout(()=>{cat.style.display="block";setTimeout(()=>{cat.style.opacity=1;cat.style.transform="scale(1)"},50)},2000);setTimeout(()=>{sn.style.opacity=1},4000)};function moveNo(){nB.style.position="fixed";const maxX=window.innerWidth-nB.offsetWidth;const maxY=window.innerHeight-nB.offsetHeight;const newX=Math.max(20,Math.min(Math.random()*maxX,maxX-20));const newY=Math.max(20,Math.min(Math.random()*maxY,maxY-20));nB.style.left=newX+"px";nB.style.top=newY+"px";nB.style.transform="none"}nB.addEventListener("mouseover",moveNo);nB.addEventListener("touchstart",(e)=>{e.preventDefault();moveNo()});</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Invitation | س✨ — Reserved for Saturday</title>
+    <!-- Open Graph Meta Tags for WhatsApp / Social Link Preview -->
+    <meta property="og:title" content="Special Invitation | س✨ — Reserved for Saturday">
+    <meta property="og:description" content="No noise, no rush—just good company and an evening kept under wraps until you arrive. Set the tone below.">
+    <meta property="og:type" content="website">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond (Serif) & Plus Jakarta Sans (Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        crimson: {
+                            950: '#160409',
+                            900: '#24070f',
+                            850: '#2b0912',
+                            800: '#3c0d19',
+                            700: '#4a1120',
+                            600: '#6e192f',
+                            500: '#94213e',
+                        },
+                        gold: {
+                            200: '#f5e6c8',
+                            300: '#e6c891',
+                            400: '#d4af6a',
+                            500: '#b88f46',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Anodized Burgundy Satin-Matte Finish */
+        body {
+            background-color: #2b0912;
+            color: #f6eff1;
+            overflow-x: hidden;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Sleek Metallic Burgundy Sheen & Warm Radial Spotlight */
+        .spotlight-bg {
+            background: 
+                radial-gradient(circle at 50% 0%, rgba(168, 42, 74, 0.34) 0%, rgba(71, 17, 31, 0.22) 42%, rgba(28, 5, 11, 0.96) 85%),
+                linear-gradient(135deg, #2b0912 0%, #47111f 48%, #22060e 100%);
+            background-attachment: fixed;
+        }
+
+        /* Glassmorphic Satin-Matte Card Styling */
+        .velvet-card {
+            background: linear-gradient(145deg, rgba(64, 15, 28, 0.58) 0%, rgba(30, 6, 13, 0.82) 100%);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(230, 200, 145, 0.16);
+            box-shadow: 0 22px 44px -15px rgba(14, 2, 5, 0.78), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+            transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        /* Interactive Selection Option Styling */
+        .option-card {
+            background: rgba(34, 7, 15, 0.62);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+            cursor: pointer;
+        }
+
+        .option-card:hover {
+            border-color: rgba(212, 175, 106, 0.38);
+            background: rgba(74, 17, 32, 0.55);
+            transform: translateY(-2px);
+        }
+
+        .option-card.selected {
+            background: linear-gradient(135deg, rgba(102, 23, 44, 0.78) 0%, rgba(45, 9, 19, 0.92) 100%);
+            border-color: rgba(230, 200, 145, 0.72);
+            box-shadow: 0 0 26px rgba(168, 42, 74, 0.38), inset 0 0 14px rgba(212, 175, 106, 0.12);
+        }
+
+        /* Subtle Twinkling Stars & Floating Embers */
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.25; transform: scale(0.95); }
+            50% { opacity: 0.9; transform: scale(1.1); }
+        }
+
+        .star-dot {
+            animation: twinkle 4s infinite ease-in-out;
+        }
+
+        /* Smooth Reveal Animation */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(16px);
+            animation: fadeUpAnim 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        @keyframes fadeUpAnim {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Subtle Equalizer Bars Animation for Music Toggle */
+        @keyframes eqPulse {
+            0%, 100% { height: 4px; }
+            50% { height: 14px; }
+        }
+        .eq-bar {
+            width: 2px;
+            height: 4px;
+            background-color: #e6c891;
+            border-radius: 9999px;
+            transition: height 0.2s ease;
+        }
+        .music-playing .eq-bar:nth-child(1) { animation: eqPulse 1.1s infinite ease-in-out 0.0s; }
+        .music-playing .eq-bar:nth-child(2) { animation: eqPulse 0.9s infinite ease-in-out 0.25s; }
+        .music-playing .eq-bar:nth-child(3) { animation: eqPulse 1.2s infinite ease-in-out 0.45s; }
+    </style>
+</head>
+<body class="spotlight-bg min-h-screen font-sans antialiased selection:bg-crimson-600 selection:text-gold-200 relative">
+
+    <!-- Local MP3 Audio Player (Upload your song.mp3 alongside index.html on GitHub) -->
+    <audio id="bgAudio" src="song.mp3" loop preload="none"></audio>
+
+    <!-- Floating Ambient Music Toggle -->
+    <button 
+        id="musicToggleBtn"
+        type="button"
+        aria-label="Toggle ambient background music"
+        class="fixed top-4 right-4 sm:top-6 sm:right-6 z-40 flex items-center gap-2.5 px-3.5 py-2 rounded-full bg-crimson-950/80 hover:bg-crimson-900/90 border border-gold-400/30 backdrop-blur-md shadow-lg transition-all duration-300 text-xs text-gold-200/90 active:scale-95"
+    >
+        <div id="eqBars" class="flex items-end gap-[2.5px] h-3.5">
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+        </div>
+        <span id="musicLabel" class="tracking-wider uppercase text-[10px] font-medium">Play Music</span>
+    </button>
+
+    <!-- Subtle Floating Particle Canvas -->
+    <canvas id="ambientCanvas" class="fixed inset-0 pointer-events-none z-0 opacity-60"></canvas>
+
+    <!-- Main Container -->
+    <main class="relative z-10 max-w-xl mx-auto px-5 pt-10 pb-20 sm:pt-14 sm:pb-24">
+
+        <!-- Header / Scorpio Constellation Accent -->
+        <header class="text-center mb-10 fade-up" style="animation-delay: 0.1s;">
+            <!-- Minimalist Scorpio Constellation SVG -->
+            <div class="inline-flex flex-col items-center justify-center mb-5">
+                <svg class="w-24 h-12 text-gold-300/80" viewBox="0 0 140 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Scorpio Constellation">
+                    <!-- Constellation Lines -->
+                    <path d="M18 14 L32 22 L44 18 L52 34 L68 44 L86 46 L102 38 L112 24 L122 28" 
+                          stroke="url(#constellationGrad)" stroke-width="0.9" stroke-dasharray="2 2" opacity="0.65"/>
+                    <!-- Stars -->
+                    <circle cx="18" cy="14" r="1.8" fill="#e6c891" class="star-dot" style="animation-delay: 0.2s;"/>
+                    <circle cx="32" cy="22" r="2.2" fill="#f5e6c8" class="star-dot" style="animation-delay: 0.8s;"/>
+                    <circle cx="44" cy="18" r="1.6" fill="#e6c891" class="star-dot" style="animation-delay: 1.4s;"/>
+                    <!-- Antares (Heart of the Scorpion) -->
+                    <circle cx="52" cy="34" r="3.2" fill="#f5e6c8" class="star-dot" style="animation-delay: 0.4s;"/>
+                    <circle cx="52" cy="34" r="6" fill="#9e1c38" opacity="0.45"/>
+                    <circle cx="68" cy="44" r="1.8" fill="#e6c891" class="star-dot" style="animation-delay: 1.9s;"/>
+                    <circle cx="86" cy="46" r="2.0" fill="#e6c891" class="star-dot" style="animation-delay: 1.1s;"/>
+                    <circle cx="102" cy="38" r="1.7" fill="#e6c891" class="star-dot" style="animation-delay: 2.3s;"/>
+                    <circle cx="112" cy="24" r="2.1" fill="#f5e6c8" class="star-dot" style="animation-delay: 0.6s;"/>
+                    <circle cx="122" cy="28" r="1.8" fill="#e6c891" class="star-dot" style="animation-delay: 1.6s;"/>
+                    <defs>
+                        <linearGradient id="constellationGrad" x1="18" y1="14" x2="122" y2="28" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#d4af6a" stop-opacity="0.2"/>
+                            <stop offset="0.5" stop-color="#f5e6c8" stop-opacity="0.8"/>
+                            <stop offset="1" stop-color="#d4af6a" stop-opacity="0.3"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="text-[11px] uppercase tracking-[0.3em] text-gold-300/70 font-medium mt-1">A Night Meant For Us</span>
+            </div>
+
+            <!-- Addressed to Saniya س✨ -->
+            <h1 class="font-serif text-4xl sm:text-5xl font-normal tracking-tight text-white mb-3">
+                For <span class="text-gold-200 italic font-medium">Saniya</span> <span class="text-gold-300 text-3xl sm:text-4xl align-middle ml-1">س✨</span>
+            </h1>
+            
+            <div class="w-12 h-[1px] bg-gradient-to-r from-transparent via-gold-400/60 to-transparent mx-auto my-4"></div>
+
+            <p class="text-sm sm:text-base text-rose-100/80 font-light leading-relaxed max-w-md mx-auto">
+                No noise, no rush—just good company and an evening kept under wraps until you arrive. Set the tone below.
+            </p>
+        </header>
+
+        <!-- Fixed Day Badge: Saturday -->
+        <section class="velvet-card rounded-2xl px-5 py-4 mb-6 fade-up flex items-center justify-between" style="animation-delay: 0.25s;">
+            <div class="flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-crimson-800/80 border border-gold-400/30 flex items-center justify-center text-gold-300 shrink-0 shadow-inner">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                    </svg>
+                </div>
+                <div>
+                    <span class="text-[10px] uppercase tracking-[0.24em] text-gold-400 font-medium block">Locked In</span>
+                    <h2 class="font-serif text-xl sm:text-2xl text-white leading-tight">This Saturday <span class="text-rose-200/70 italic font-normal text-lg">— Reserved for Us</span></h2>
+                </div>
+            </div>
+            <span class="text-[11px] uppercase tracking-[0.18em] text-gold-200/90 bg-crimson-950/70 border border-gold-400/25 px-3 py-1 rounded-full shrink-0">
+                Saturday
+            </span>
+        </section>
+
+        <!-- Step 1: Hint & Two-Option Vibe Selector -->
+        <section class="velvet-card rounded-2xl p-5 sm:p-7 mb-6 fade-up" style="animation-delay: 0.4s;">
+            <div class="flex items-center justify-between mb-2">
+                <div>
+                    <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-medium block mb-0.5">01 / The Hint</span>
+                    <h2 class="font-serif text-2xl text-white">What’s the energy?</h2>
+                </div>
+                <span class="text-gold-300/50 text-lg">✦</span>
+            </div>
+
+            <!-- Subtle Mystery Hint -->
+            <p class="text-xs sm:text-sm text-rose-100/75 italic font-serif tracking-wide bg-crimson-950/50 border border-white/5 rounded-xl px-4 py-2.5 mb-5">
+                “No spoilers just yet... just tell me the energy you want.”
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="vibeOptions">
+                <!-- Option 1: Playful Date -->
+                <button type="button" data-vibe="Playful Date" class="option-card selected rounded-xl p-4 text-left flex items-start gap-3.5">
+                    <div class="w-9 h-9 rounded-lg bg-crimson-800/80 border border-gold-400/25 flex items-center justify-center shrink-0 mt-0.5 text-gold-300">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-xl text-white leading-snug">Playful Date</h3>
+                        <p class="text-xs text-rose-100/65 font-light mt-0.5 leading-relaxed">Lighthearted, spontaneous, and full of laughs.</p>
+                    </div>
+                </button>
+
+                <!-- Option 2: Romantic Date -->
+                <button type="button" data-vibe="Romantic Date" class="option-card rounded-xl p-4 text-left flex items-start gap-3.5">
+                    <div class="w-9 h-9 rounded-lg bg-crimson-800/80 border border-gold-400/25 flex items-center justify-center shrink-0 mt-0.5 text-gold-300">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c-1.5 2.5-3 4.5-3 6.5a3 3 0 106 0c0-2-1.5-4-3-6.5zM9 14h6v7H9v-7z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-xl text-white leading-snug">Romantic Date</h3>
+                        <p class="text-xs text-rose-100/65 font-light mt-0.5 leading-relaxed">Intimate, warm, and unhurried.</p>
+                    </div>
+                </button>
+            </div>
+        </section>
+
+        <!-- Step 2: Dress Code Selector (Red or Yellow) -->
+        <section class="velvet-card rounded-2xl p-5 sm:p-7 mb-8 fade-up" style="animation-delay: 0.55s;">
+            <div class="flex items-center justify-between mb-4">
+                <div>
+                    <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-medium block mb-0.5">02 / Dress Code</span>
+                    <h2 class="font-serif text-2xl text-white">Pick your color for Saturday</h2>
+                </div>
+                <span class="text-gold-300/50 text-lg">✦</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3" id="dressOptions">
+                <!-- Red Option -->
+                <button type="button" data-dress="Red" class="option-card selected rounded-xl p-4 text-left flex items-center gap-3.5">
+                    <span class="w-8 h-8 rounded-full shrink-0 border border-gold-200/40 shadow-[0_0_16px_rgba(220,38,38,0.55)]" style="background: radial-gradient(circle at 30% 30%, #ef4444, #991b1b);"></span>
+                    <div>
+                        <span class="block font-serif text-xl text-white leading-tight">Red</span>
+                        <span class="block text-[11px] text-rose-200/60 mt-0.5">Bold & Crimson</span>
+                    </div>
+                </button>
+
+                <!-- Yellow Option -->
+                <button type="button" data-dress="Yellow" class="option-card rounded-xl p-4 text-left flex items-center gap-3.5">
+                    <span class="w-8 h-8 rounded-full shrink-0 border border-gold-200/40 shadow-[0_0_16px_rgba(250,204,21,0.45)]" style="background: radial-gradient(circle at 30% 30%, #fde047, #ca8a04);"></span>
+                    <div>
+                        <span class="block font-serif text-xl text-white leading-tight">Yellow</span>
+                        <span class="block text-[11px] text-rose-200/60 mt-0.5">Warm & Golden</span>
+                    </div>
+                </button>
+            </div>
+        </section>
+
+        <!-- Refined Summary & RSVP Card -->
+        <section class="relative rounded-2xl p-6 sm:p-8 border border-gold-400/35 bg-gradient-to-b from-crimson-800/85 to-crimson-950/95 shadow-2xl fade-up" style="animation-delay: 0.7s;">
+            <!-- Decorative Corner Accents -->
+            <div class="absolute top-3 left-3 w-3 h-3 border-t border-l border-gold-400/50 rounded-tl-sm"></div>
+            <div class="absolute top-3 right-3 w-3 h-3 border-t border-r border-gold-400/50 rounded-tr-sm"></div>
+            <div class="absolute bottom-3 left-3 w-3 h-3 border-b border-l border-gold-400/50 rounded-bl-sm"></div>
+            <div class="absolute bottom-3 right-3 w-3 h-3 border-b border-r border-gold-400/50 rounded-br-sm"></div>
+
+            <div class="text-center mb-5">
+                <span class="text-[10px] uppercase tracking-[0.28em] text-gold-300/80">Your Evening Itinerary</span>
+                <h3 class="font-serif text-2xl sm:text-3xl text-white mt-1">A Date Night for <span class="text-gold-200">س✨</span></h3>
+            </div>
+
+            <!-- Dynamic Itinerary Summary -->
+            <div class="bg-black/35 border border-white/5 rounded-xl p-4 mb-6 space-y-2.5 text-sm">
+                <div class="flex justify-between items-center border-b border-white/5 pb-2">
+                    <span class="text-rose-200/60 text-xs uppercase tracking-wider">When</span>
+                    <span class="text-gold-200 font-medium">This Saturday</span>
+                </div>
+                <div class="flex justify-between items-center border-b border-white/5 pb-2">
+                    <span class="text-rose-200/60 text-xs uppercase tracking-wider">Time & Place</span>
+                    <span class="text-rose-100/90 italic font-serif text-base text-right">Kept a secret — I’ll pick you up</span>
+                </div>
+                <div class="flex justify-between items-center border-b border-white/5 pb-2">
+                    <span class="text-rose-200/60 text-xs uppercase tracking-wider">The Energy</span>
+                    <span id="summaryVibe" class="text-white font-medium text-right">Playful Date</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-rose-200/60 text-xs uppercase tracking-wider">Dress Code</span>
+                    <span id="summaryDress" class="text-gold-200 font-medium">Red</span>
+                </div>
+            </div>
+
+            <!-- Primary WhatsApp RSVP Action -->
+            <div class="space-y-3">
+                <button 
+                    id="whatsappBtn"
+                    type="button"
+                    class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-crimson-600 via-crimson-500 to-crimson-600 hover:from-crimson-500 hover:to-crimson-500 text-white font-medium text-sm sm:text-base tracking-wide border border-gold-300/40 shadow-[0_10px_30px_-5px_rgba(158,28,56,0.65)] transition-all duration-300 flex items-center justify-center gap-2.5 active:scale-[0.99]"
+                >
+                    <!-- WhatsApp Icon SVG -->
+                    <svg class="w-5 h-5 text-gold-200" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                        <path d="M12 2C6.486 2 2 6.486 2 12c0 1.841.503 3.633 1.456 5.197L2 22l4.948-1.423A9.932 9.932 0 0012 22c5.514 0 10-4.486 10-10S17.514 2 12 2zm0 18.182c-1.577 0-3.112-.437-4.444-1.263l-.319-.197-3.304.95.966-3.22-.216-.332A8.146 8.146 0 013.818 12c0-4.512 3.67-8.182 8.182-8.182 4.511 0 8.182 3.67 8.182 8.182 0 4.511-3.671 8.182-8.182 8.182z"/>
+                    </svg>
+                    <span>Confirm & Send via WhatsApp</span>
+                </button>
+
+                <!-- Fallback Copy Option -->
+                <button 
+                    id="copyBtn"
+                    type="button"
+                    class="w-full py-2.5 px-4 rounded-xl bg-white/[0.03] hover:bg-white/[0.07] text-rose-200/75 hover:text-gold-200 text-xs tracking-wider uppercase border border-white/10 transition-colors flex items-center justify-center gap-2"
+                >
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"></path>
+                    </svg>
+                    <span id="copyBtnText">Copy Note Instead</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Minimal Footer -->
+        <footer class="text-center mt-10 text-[11px] text-rose-200/40 tracking-widest uppercase">
+            <span>Crafted exclusively for س✨</span>
+        </footer>
+
+    </main>
+
+    <!-- Custom Toast Notification (No alert() used) -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
+        <div class="bg-crimson-900/95 border border-gold-400/50 text-gold-200 px-5 py-3 rounded-full shadow-2xl text-xs sm:text-sm flex items-center gap-2 backdrop-blur-md">
+            <span class="text-gold-400">✦</span>
+            <span id="toastMessage">Invitation note copied to clipboard</span>
+        </div>
+    </div>
+
+    <script>
+        // ==========================================
+        // BACKGROUND MP3 AUDIO PLAYER WITH AUTO-START ON FIRST INTERACTION & FADE-IN
+        // Place "song.mp3" in the same GitHub folder as index.html
+        // ==========================================
+        const bgAudio = document.getElementById('bgAudio');
+        const musicToggleBtn = document.getElementById('musicToggleBtn');
+        const musicLabel = document.getElementById('musicLabel');
+        const eqBars = document.getElementById('eqBars');
+
+        let isMusicPlaying = false;
+        let userManuallyPaused = false;
+        let fadeInterval = null;
+
+        function fadeAudioIn(targetVolume = 0.75) {
+            clearInterval(fadeInterval);
+            bgAudio.volume = 0;
+            fadeInterval = setInterval(() => {
+                if (bgAudio.volume < targetVolume - 0.05) {
+                    bgAudio.volume = Math.min(targetVolume, bgAudio.volume + 0.05);
+                } else {
+                    bgAudio.volume = targetVolume;
+                    clearInterval(fadeInterval);
+                }
+            }, 120);
+        }
+
+        function setPlayingUI(playing) {
+            isMusicPlaying = playing;
+            if (playing) {
+                eqBars.classList.add('music-playing');
+                musicLabel.textContent = 'Pause Music';
+            } else {
+                eqBars.classList.remove('music-playing');
+                musicLabel.textContent = 'Play Music';
+            }
+        }
+
+        async function startMusic(silentFail = false) {
+            if (isMusicPlaying) return;
+            try {
+                await bgAudio.play();
+                fadeAudioIn(0.75);
+                setPlayingUI(true);
+            } catch (err) {
+                if (!silentFail) {
+                    showToast('Upload song.mp3 to your GitHub folder to enable audio.');
+                }
+            }
+        }
+
+        function pauseMusic() {
+            clearInterval(fadeInterval);
+            bgAudio.pause();
+            setPlayingUI(false);
+        }
+
+        async function toggleMusic(e) {
+            e.stopPropagation();
+            if (!isMusicPlaying) {
+                userManuallyPaused = false;
+                await startMusic(false);
+            } else {
+                userManuallyPaused = true;
+                pauseMusic();
+            }
+        }
+
+        musicToggleBtn.addEventListener('click', toggleMusic);
+
+        // Attempt immediate playback on load, and unlock on first tap/click anywhere if blocked by mobile browser
+        function unlockOnFirstInteraction() {
+            if (!isMusicPlaying && !userManuallyPaused) {
+                startMusic(true);
+            }
+        }
+
+        document.addEventListener('pointerdown', unlockOnFirstInteraction, { once: true });
+        document.addEventListener('touchstart', unlockOnFirstInteraction, { once: true });
+        document.addEventListener('keydown', unlockOnFirstInteraction, { once: true });
+
+        // ==========================================
+        // INTERACTIVE SELECTION & WHATSAPP RSVP LOGIC
+        // ==========================================
+        // Optional: Add your phone number with country code (e.g., "919876543210")
+        const YOUR_WHATSAPP_NUMBER = "";
+
+        const state = {
+            vibe: "Playful Date",
+            dress: "Red"
+        };
+
+        const summaryVibe = document.getElementById('summaryVibe');
+        const summaryDress = document.getElementById('summaryDress');
+        const vibeButtons = document.querySelectorAll('#vibeOptions .option-card');
+        const dressButtons = document.querySelectorAll('#dressOptions .option-card');
+
+        function updateSummary() {
+            summaryVibe.textContent = state.vibe;
+            summaryDress.textContent = state.dress;
+        }
+
+        vibeButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                vibeButtons.forEach(b => b.classList.remove('selected'));
+                btn.classList.add('selected');
+                state.vibe = btn.getAttribute('data-vibe');
+                updateSummary();
+            });
+        });
+
+        dressButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                dressButtons.forEach(b => b.classList.remove('selected'));
+                btn.classList.add('selected');
+                state.dress = btn.getAttribute('data-dress');
+                updateSummary();
+            });
+        });
+
+        function buildInviteMessage() {
+            return `Hey! I saw the invitation ✨\n\nI'm in for This Saturday:\n• Energy: ${state.vibe}\n• Dress Code: ${state.dress}\n\nReady for the surprise pickup!`;
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toastMessage');
+            toastMessage.textContent = message;
+            toast.classList.remove('opacity-0', 'translate-y-3');
+            toast.classList.add('opacity-100', 'translate-y-0');
+
+            clearTimeout(window.toastTimer);
+            window.toastTimer = setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-3');
+                toast.classList.remove('opacity-100', 'translate-y-0');
+            }, 3200);
+        }
+
+        document.getElementById('whatsappBtn').addEventListener('click', () => {
+            const text = encodeURIComponent(buildInviteMessage());
+            const baseUrl = YOUR_WHATSAPP_NUMBER
+                ? `https://wa.me/${YOUR_WHATSAPP_NUMBER}?text=${text}`
+                : `https://wa.me/?text=${text}`;
+            window.open(baseUrl, '_blank', 'noopener,noreferrer');
+        });
+
+        document.getElementById('copyBtn').addEventListener('click', () => {
+            const message = buildInviteMessage();
+            const tempInput = document.createElement('textarea');
+            tempInput.value = message;
+            tempInput.style.position = 'fixed';
+            tempInput.style.opacity = '0';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast('Invitation response copied to clipboard');
+                const copyBtnText = document.getElementById('copyBtnText');
+                copyBtnText.textContent = 'Copied!';
+                setTimeout(() => {
+                    copyBtnText.textContent = 'Copy Note Instead';
+                }, 2200);
+            } catch (err) {
+                showToast('Could not copy automatically');
+            }
+            document.body.removeChild(tempInput);
+        });
+
+        // ==========================================
+        // SUBTLE AMBIENT GOLD EMBER PARTICLE CANVAS
+        // ==========================================
+        const canvas = document.getElementById('ambientCanvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+
+        function initParticles() {
+            particles = [];
+            const count = Math.min(36, Math.floor((canvas.width * canvas.height) / 28000));
+            for (let i = 0; i < count; i++) {
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    radius: Math.random() * 1.6 + 0.5,
+                    speedY: -(Math.random() * 0.25 + 0.08),
+                    speedX: (Math.random() - 0.5) * 0.15,
+                    alpha: Math.random() * 0.55 + 0.15
+                });
+            }
+        }
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                p.y += p.speedY;
+                p.x += p.speedX;
+
+                if (p.y < -5) {
+                    p.y = canvas.height + 5;
+                    p.x = Math.random() * canvas.width;
+                }
+                if (p.x < -5) p.x = canvas.width + 5;
+                if (p.x > canvas.width + 5) p.x = -5;
+
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(230, 200, 145, ${p.alpha})`;
+                ctx.fill();
+            });
+            requestAnimationFrame(animateParticles);
+        }
+
+        window.addEventListener('resize', () => {
+            resizeCanvas();
+            initParticles();
+        });
+
+        window.onload = function() {
+            resizeCanvas();
+            initParticles();
+            animateParticles();
+            startMusic(true);
+        };
+    </script>
+</body>
+</html>
